@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+numpy
+scikit-learn
+openai
+python-multipart
+psycopg2-binary  # for Supabase PostgreSQL
+supabase  # Supabase Python client
+tqdm
+python-dotenv
+nltk
+requests
+pgvector  # for vector similarity search in PostgreSQL
+python-dotenv
