@@ -2,7 +2,7 @@
 
 ## Overview
 
-At Docsum, we're building an AI-powered document analysis platform that helps users extract insights and answer questions from their document repositories. Your challenge is to implement a Retrieval-Augmented Generation (RAG) pipeline that enables conversational AI interactions with a knowledge base of documents.
+We're building an AI-powered document analysis platform that helps users extract insights and answer questions from their document repositories. Your challenge is to implement a Retrieval-Augmented Generation (RAG) pipeline that enables conversational AI interactions with a knowledge base of documents.
 
 ## Background
 
@@ -144,12 +144,8 @@ We'll evaluate your submission based on:
    - Provide clear code documentation with docstrings and comments
 4. Create a zip file of your solution and submit it via the Google Drive link provided to you.
 
-## Time Expectation
+# Questions?
 
-You have **48 hours** from the time you receive this assignment to complete and submit your solution. We recommend spending 6-8 hours on implementation and 1-2 hours on documentation.
-
-## Questions?
-
-If you have any questions or need clarification, please don't hesitate to reach out to us at [founders@docsum.ai](mailto:founders@docsum.ai).
+If you have any questions or need clarification, please don't hesitate to reach out to us.
 
 Good luck!
